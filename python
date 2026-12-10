@@ -1,0 +1,3 @@
+#Debugging the identifying and correct the error
+   number=input("enter the number:", ")
+print("enter the number:numer")
